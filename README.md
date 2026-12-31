@@ -4,8 +4,10 @@ A collection of embedded systems and microcontroller prototypes built with **ESP
 
 ## Projects Included
 
-- **`dht11deneme/` — Temperature & Humidity Monitoring (DHT11)**
-  Reads ambient temperature and humidity data from a DHT11 sensor and triggers threshold-based LED indicators.
+- **`dht11-nem-sicaklik/` — Temperature & Humidity Monitoring (DHT11)**
+  Reads ambient temperature and humidity data from a DHT11 sensor and outputs readings to the Serial Monitor.
+- **`dht11-sicaklik-led/` — Temperature-Threshold LED Control (DHT11)**
+  Reads ambient temperature from a DHT11 sensor and triggers staged LED indicators based on defined temperature thresholds.
 - **`hc-sr04mesafeled/` — Ultrasonic Distance Measurement (HC-SR04)**
   Measures object distance using an HC-SR04 ultrasonic sensor and provides real-time visual feedback via LEDs.
 - **`servo_led_pot/` — Potentiometer-Controlled Servo Motor & LEDs**
